@@ -1,0 +1,1 @@
+export { expensesDescription } from './expenses';

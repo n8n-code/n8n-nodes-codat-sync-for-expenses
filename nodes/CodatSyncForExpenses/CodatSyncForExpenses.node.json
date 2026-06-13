@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevCodatSyncForExpenses",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-codat-sync-for-expenses"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-codat-sync-for-expenses?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
